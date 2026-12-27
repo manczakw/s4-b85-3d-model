@@ -1,6 +1,6 @@
 # Audi S4 B8.5
 
-A near-black 2014 US quattro sedan, built for a 360° exterior view on a phone. The car has satin aluminium mirrors, black window surrounds, a smoked sunroof and 19-inch split-spoke wheels.
+A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for a 360° exterior view on a phone. The car has satin aluminium mirrors, black window surrounds, a smoked sunroof and 19-inch split-spoke wheels.
 
 [**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Dimensions, credits and use](MODEL.md)
 
@@ -18,11 +18,11 @@ A near-black 2014 US quattro sedan, built for a 360° exterior view on a phone. 
 | --- | --- |
 | ![Hood leading edge above the grille and headlamps](renders/hood.png) | ![Tail lamps and bumper corners above the four exhaust outlets](renders/rear-bumper.png) |
 
-[Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
+[Rear quarter, wheel arch and fuel flap](renders/rear-quarter.png) · [Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
 
-| US xenon headlamp | Split rear lamp |
+| European xenon headlamp | Split rear lamp |
 | --- | --- |
-| ![Headlamp with a recessed projector, bent light guide and amber side marker](renders/headlamp.png) | ![Tail lamp showing two reflector rows, clear strip and boot seam](renders/tail-lamp.png) |
+| ![Headlamp with a recessed projector, bent light guide and clear prismatic corner](renders/headlamp.png) | ![Tail lamp showing two reflector rows, clear strip and boot seam](renders/tail-lamp.png) |
 
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
