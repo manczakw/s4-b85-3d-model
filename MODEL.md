@@ -1,6 +1,6 @@
 # Audi S4 B8.5 model notes
 
-The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro sedan. The [Blender 4.5.4 LTS file](s4_b85.blend) keeps separate body, glazing, trim, lamps, cabin, drivetrain, exhaust and wheel assemblies with packed images. The built-in glTF exporter combines stationary surfaces for the mobile file. The four named wheels retain their hub origins.
+The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro sedan. The [Blender 4.5.4 LTS file](s4_b85.blend) keeps separate body, glazing, trim, lamps, cabin, drivetrain, exhaust and wheel assemblies with packed images. The editable master has 103,720 triangles and eight packed images. The mobile export simplifies narrow trim and small fittings, combines stationary surfaces and shares texture space. The four complete brake assemblies stay fixed in their arches. The four named wheels retain their hub origins.
 
 ## Measured export
 
@@ -10,10 +10,10 @@ The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro
 | Width including mirrors | 2,040 mm |
 | Wheelbase and tracks | 2,811 mm wheelbase, 1,552 mm front track, 1,539 mm rear track |
 | Overhangs | 868 mm front, 1,037 mm rear |
-| Geometry | 99,900 triangles, 90,548 exported vertices, 47 draw calls |
-| GLB | 4,128,588 bytes, glTF 2.0, no extensions or external files |
-| Materials | 22 metallic-roughness finishes including paint, smoked glass, lacquer, mirror glass, satin aluminium, polished trim, prismatic reflectors, clear lenses, light guides, separate Alcantara and leather finishes, rims, tyres, rotors and calipers |
-| Embedded images | Two 1,024 × 512 PNGs for lamp and metal colours and normals, two 1,024 × 256 PNGs for tyre colour and tread normals, one 1,024 × 128 PNG for machined steel, drill marks and caliper lettering |
+| Geometry | 99,998 triangles, 97,952 exported vertices, 47 draw calls |
+| GLB | 4,457,768 bytes, glTF 2.0, no extensions or external files |
+| Materials | 24 metallic-roughness finishes including paint, smoked glass, lacquer, mirror glass, satin aluminium, polished trim, prismatic reflectors, clear lenses, light guides, separate Alcantara and leather finishes, woven inlays, gauges, rims, tyres, rotors and calipers |
+| Embedded images | Two 1,024 × 512 PNGs for lamp and metal colours and normals with the cabin textures on the colour page, two 1,024 × 256 PNGs for tyre colour and tread normals, one 1,024 × 128 PNG for machined steel, drill marks and caliper lettering |
 
 The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root around Y. Its origin lies on the ground midway between the bumpers. Each tyre reaches Y = 0. Wheel coordinates below are in metres, with left and right as seen from the driver's seat.
 
@@ -24,9 +24,32 @@ The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root ar
 
 ## Cabin and running gear
 
-[The steering wheel and instruments](renders/left-hand-drive.png) sit on the vehicle’s left, towards +X when looking along +Z with +Y up. The wheel centre and driver’s seat centre are both about 0.39 m left of the centreline. The [front sport seats](renders/sport-seats.png) and [rear bench](renders/rear-seats.png) use pale Lunar Silver inserts, black leather bolsters, pale edging and separate head restraints. [Audi’s A4/S4 catalogue, pages 46–49](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=46) guided the two-tone Alcantara and leather combination and mirror details. The [tapered silver caps](renders/mirror-cap.png) sit on black stalks. An indicator strip follows the lower edge and a black gasket surrounds the [recessed glass](renders/mirror-glass.png).
+[The steering wheel and instruments](renders/left-hand-drive.png) sit on the vehicle’s left, towards +X when looking along +Z with +Y up. The wheel centre and driver’s seat centre are both about 0.39 m left of the centreline.
 
-Each [19-inch wheel](renders/wheel.png) has ten curved split-spoke pairs, a shallow concave face, recessed bolts, a valve stem and a ring centre cap. The [front brakes](renders/brakes.png) take their scale from the 375 mm option in [Audi’s Q7 chassis guide, page 23](https://content.datarunners.net/content/SSP/994633AG.pdf#page=23) and their shape from [Akebono six-piston calipers](https://www.killerbrakes.com/product/audi-rs4-b9-rs5-b9-q7-sq7-4m-caliper-adapter-bracket-akebono-6pots-d3507/). The rear brakes are smaller. This custom appearance makes no claim about parts compatibility.
+[Sculpted front sport seats](renders/sport-seats.png) have pale Alcantara centres that widen over the shoulders, black leather bolsters, twin contrast seams and [separate thigh pads](renders/sport-seat-detail.png). The integrated dark head restraints meet [embossed S4 neck panels](renders/seat-embossing.png). A custom texture gives the fabric a fine directional nap. [Audi’s A4/S4 catalogue, pages 46–49](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=46) guided the Lunar Silver and black combination. The [rear bench](renders/rear-seats.png) carries the two-tone treatment across three seats with a stowed armrest. Its cut lines are an interpretation. [The cockpit](renders/cockpit.png) includes a flat-bottom wheel with switch pads, two instrument dials, woven door inlays and a trimmed selector console.
+
+The [tapered silver caps](renders/mirror-cap.png) sit on black stalks. An indicator strip follows the lower edge and a black gasket surrounds the [recessed glass](renders/mirror-glass.png).
+
+### Wheels and brakes
+
+The **255/35 R19** sidewall marking gives a nominal 255 mm section width and a sidewall height of 35% of that width. The 19-inch measurement runs across the bead seats inside the visible lip. See [Michelin’s sizing guide](https://business.michelin.co.uk/tyre-sizes) and [wheel anatomy](https://readywheels.com/resources/wheel-basics/).
+
+| Measurement on the reopened GLB | Front | Rear |
+| --- | ---: | ---: |
+| Bead diameter | 482.6 mm | 482.6 mm |
+| Visible outer lip diameter | 520 mm | 520 mm |
+| Tyre width × diameter | 255 × 664 mm | 255 × 664 mm |
+| Vertical gap from tread to paint at the hub centreline | 32 mm | 38 mm |
+
+All four rims measure 19.000 inches at the bead seats. The outer lip spans 78.3% of the tyre diameter in side elevation. The nominal tyre diameter is 661.1 mm. Keeping the 332 mm hub height and ground contact adds 1.45 mm of radius to that estimate. These are geometric measurements on a static car.
+
+Each [19-inch wheel](renders/wheel.png) has ten curved split-spoke pairs, a shallow concave face, recessed bolts, a valve stem and a ring centre cap. The five bolts sit on a 112 mm pitch circle.
+
+The [front discs](renders/brakes.png) follow [Zimmermann 100.3363.70](https://www.autodoc.co.uk/zimmermann/8761328). Both measure 380 mm across the friction ring and 36 mm thick, with 52 mm overall height and a 68 mm centre bore. The stepped aluminium bell is modelled separately from the ring. The castings follow the shape of [Akebono six-piston calipers](https://www.killerbrakes.com/product/audi-rs4-b9-rs5-b9-q7-sq7-4m-caliper-adapter-bracket-akebono-6pots-d3507/). The silver castings have an angled, underlined Akebono mark. The rotor texture has a brushed wear track and 17 staggered groups of three holes. Both the [near side](renders/wheel.png) and [far side](renders/opposite-wheel.png) have upright centre rings and readable sidewall lettering. The modelled rear discs measure 322.5 mm. A clearance check at one-degree intervals through a full revolution found no contact between the front caliper and the wheel. These dimensions describe a visual customisation and do not establish parts compatibility.
+
+### Exhaust and underbody
+
+In the [Audi side photograph](https://hips.hearstapps.com/mtg-prod/65c64950500f16000887f8fa/2013-audi-s4-side.jpg), the lower corner rises from the rear wheel to a short bright exhaust outlet. The [rear three-quarter photograph](https://static.tcimg.net/vehicles/exterior_spin/5ad55a373cefae1b/2014-Audi-S4.jpg) shows a little metal beneath the tips. The model raises and tapers the silencer bodies, bends the pipes up to meet them and continues the black lower bumper around both corners. A 3 mm grid of horizontal rays on each side found no exposed silencer in the [true side view](renders/side.png). Both remain visible [from below](renders/rear-drive.png).
 
 The [underside](renders/underbody.png) leaves the lower [V6 block, oil pan, transmission and front final drive](renders/engine-gearbox.png) visible. A propeller shaft runs through the tunnel to the [rear differential](renders/rear-drive.png). The model includes subframes, half shafts, suspension arms, floor rails, shields, two exhaust runs with resonators and a pair of rear silencers. [Audi’s 0B5 transmission overview](https://content.datarunners.net/content/SSP/950143.pdf#page=6) guided the drivetrain layout. An [aftermarket B8 S4 exhaust diagram, page 3](https://bd8ba3c866c8cbc330ab-7b26c6f3e01bf511d4da3315c66902d6.r6.cf1.rackcdn.com/PDF_8553_Audi_B8_S4_ECS_Valved_Exhaust_System_Installation_r4.pdf#page=3) informed the routing. The [four rolled tips](renders/exhaust.png) now follow the curve of the diffuser. At 361 mm above the ground the inner pair projects about 4 mm beyond the adjacent valance and the outer pair about 14 mm.
 
@@ -70,13 +93,13 @@ These are projected bounds rounded to whole pixels. The camera settings and the 
 
 Blender reopened the GLB in a clean scene and measured its bounds. The [orbit check](renders/turn.png) covered 24 views. The [opening view](renders/mobile.png) uses about 38° from head-on and 11° above horizontal. The [front](renders/front.png) and [rear](renders/rear.png) use centred perspective views. The front camera sits 14.4 m from the model origin at a height of 0.956 m. The rear camera sits 11.4 m away at 1.083 m. Both aim at a height of 0.72 m. The side view is orthographic. No handset performance measurement is available.
 
-The panel contours, paint shade, lamps, brake sizes, 664 mm tyre diameter and sport-seat interior are visual approximations. Narrow highlights can still change direction near the lamp corners, wheel lips, boot recess and diffuser. The bright reflection near the base of the windscreen comes from the opposite mirror in the studio view. The windows and lamp covers use alpha blending, so reflections and visibility through overlapping panes vary by viewer. Door seams, instruments and the floor structure are simplified. The engine and transmission show exterior casings only, with the splash cover omitted for visibility. Supports and pipe joints overlap where assemblies meet. Brake drilling and lettering are textured. The calipers share the wheel assemblies for static viewing. This model is for exterior viewing and has no mechanical fit specification.
+The panel contours, paint shade, lamps, rear brake sizes, 664 mm tyre diameter and sport-seat interior are visual approximations. Narrow highlights can still change direction near the lamp corners, wheel lips, boot recess and diffuser. The bright reflection near the base of the windscreen comes from the opposite mirror in the studio view. The windows and lamp covers use alpha blending, so reflections and visibility through overlapping panes vary by viewer. Door seams, instruments and the floor structure are simplified. The engine and transmission show exterior casings only, with the splash cover omitted for visibility. Supports and pipe joints overlap where assemblies meet. Brake drilling, caliper and tyre lettering use original textures. Internal vents and floating fasteners are omitted. The instruments are static and the console switches are simplified. This model is for exterior viewing and has no mechanical fit specification.
 
 ## Author, references and rights
 
 Model direction by [manczakw](https://github.com/manczakw). Original mesh, texture maps and renders made with OpenAI Codex and Blender.
 
-The project's original work is licensed under the [Apache License, Version 2.0](LICENSE). Audi names and emblems belong to their respective owners. This independent visualisation grants no rights to those marks or to the reference materials listed below.
+The project's original work is licensed under the [Apache License, Version 2.0](LICENSE). Audi, Michelin, Zimmermann and Akebono names and marks belong to their respective owners. This independent visualisation grants no rights to those marks or to the reference materials listed below.
 
 - [Audi of America dimension drawing, page 4](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_specs.pdf#page=4) and [Audi A4/S4 sedan outline](https://www.audi.com/de/publikationen/weitere/audi-a4-sedan-2012-4d-gd-en-1959/download) guided scale, wheel centres, roof and glass.
 - [Audi of America facelift description, page 2](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_pr.pdf#page=2) guided the bonnet, clipped grille corners, angular intakes and rectangular fog lamps. [TrueCar exterior views](https://www.truecar.com/overview/audi/s4/2014/) and [rear view](https://static.tcimg.net/vehicles/exterior_spin/193dbcfbea2870a9/2014-Audi-S4.jpg) guided the contours.
