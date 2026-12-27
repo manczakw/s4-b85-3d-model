@@ -20,7 +20,7 @@ The [STL](MODEL.md#stl-export) is full size in millimetres. It contains separate
 | --- | --- |
 | ![Hood leading edge above the grille and headlamps](renders/hood.png) | ![Tail lamps and bumper corners above the four exhaust outlets](renders/rear-bumper.png) |
 
-[Hood and fender joint in profile](renders/hood-seam.png) · [Hood edge over the front lamp](renders/hood-profile.png) · [Rear quarter, wheel arch and fuel flap](renders/rear-quarter.png) · [Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
+[Hood and fender joint in profile](renders/hood-seam.png) · [Hood edge over the front lamp](renders/hood-profile.png) · [Panel gap measurements](MODEL.md#lamps-and-bodywork) · [Rear quarter, wheel arch and fuel flap](renders/rear-quarter.png) · [Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
 
 | European xenon headlamp | Split rear lamp |
 | --- | --- |

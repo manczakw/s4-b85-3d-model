@@ -67,17 +67,21 @@ The [European headlamps](renders/headlamp.png) pair a recessed xenon projector w
 
 The [bonnet edge](renders/hood.png) meets the top of the grille surround, dips at each upper corner and follows the headlamp gasket. The edge has a short return behind the trim. The inner tips of the clear covers extend toward the grille while the white light guides sit farther out. The [low three-quarter view](renders/hood-profile.png) shows how the light meets the front wing.
 
-The [bonnet and wing joint](renders/hood-seam.png) drops from the windscreen, flattens over the axle, then turns down to the headlamp. A recessed channel with rolled edges replaces the old line on the surface. The two higher creases in the bonnet remain separate. The centre peaks about 130 mm before the windscreen and drops 6 mm into the black seal.
+The [bonnet and wing joint](renders/hood-seam.png) curves away from the windscreen, runs straight for about 523 mm over the front wheel and bends down to the headlamp. The sides of the recessed gap follow the same straight line in plan and elevation. The rounded shoulders carry the paint reflection across the joint. The two higher creases in the bonnet remain separate. The centre peaks about 130 mm before the windscreen and drops 6 mm into the black seal.
 
-| Measurement on the mesh | Previous `6f0a995` | Current |
+| Measurement on the mesh | Previous `516f761` | Current |
 | --- | ---: | ---: |
-| Height of the panel joint 190 mm behind the front axle | 884 mm | 841 mm |
-| Height of the panel joint above the front axle | 861 mm | 825 mm |
-| Height of the panel joint 460 mm ahead of the front axle | 763 mm | 748 mm |
-| Centre rise in the first 100 mm behind the bonnet edge | 86 mm | 88 mm |
+| Height of the panel joint 190 mm behind the front axle | 841 mm | 860 mm |
+| Height of the panel joint above the front axle | 825 mm | 838 mm |
+| Height of the panel joint 460 mm ahead of the front axle | 748 mm | 749 mm |
+| Centre rise in the first 100 mm behind the bonnet edge | 88 mm | 88 mm |
 | Centre height above the ground at the front axle | 944 mm | 944 mm |
 
-[Audi’s saloon plan and elevation](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=63) guided the crown. The [side photograph](https://images.hgmsites.net/hug/2013-audi-s4_100368188_h.jpg) guided the joint. The side check uses a perspective camera aligned to the wheelbase and front hub. Heights above are measured from the ground to the average position of the joint vertices in each section, with interpolation between sections. At 24 points from the centre of the bonnet to the outer lamp on one side, the upper edge of the joint sits within 1.4 mm of the nearest grille or headlamp surface in the model. These dimensions describe a visual fit. They are unsuitable for manufacturing.
+[Audi’s S4 saloon drawing on page 63](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=63) guided the crown and the joint. Following the [side photograph](https://images.hgmsites.net/hug/2013-audi-s4_100368188_h.jpg) alone had introduced an extra bend in the [front three-quarter view](renders/front-three-quarter.png). The drawing takes priority where the two references differ.
+
+To check the exported GLB, sample the gap at 12 sections from 283 mm behind the axle to 236 mm ahead. Compare the centre of each section with the straight line through the first and last centres. The largest deviation fell from 21 mm to less than 0.01 mm on each side. The 523 mm span is a modelling choice estimated from the drawing.
+
+Heights above are measured from the ground to the average position of the joint vertices in each section, with interpolation between sections. At 24 points from the centre of the bonnet to the outer lamp on one side, the upper edge of the joint sits within 1.4 mm of the nearest grille or headlamp surface in the model. These dimensions describe a visual fit. They are unsuitable for manufacturing.
 
 The [rear quarter](renders/rear-quarter.png) follows a continuous curve from the rear door into the wheel flare. The handle, door gap, fuel flap and outer bumper seam follow this surface. Smooth shading normals carry the reflections around the front wings, over the outer rear lamps and across the [rear bumper](renders/rear-bumper.png). The rear bumper keeps its original panel shape and crease.
 
