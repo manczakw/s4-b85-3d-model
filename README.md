@@ -1,0 +1,19 @@
+# Audi S4 B8.5
+
+A near-black 2014 US quattro sedan, built for a 360° exterior view on a phone. The car has satin aluminium mirrors, black window surrounds, a smoked sunroof and 19-inch split-spoke wheels.
+
+[**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Dimensions, credits and use](MODEL.md)
+
+![Front three-quarter view of the Audi S4 on a charcoal studio floor](renders/front-three-quarter.png)
+
+![True side profile of the S4](renders/side.png)
+
+![Rear three-quarter view showing the rear lights, boot lip and four exhaust tips](renders/rear-three-quarter.png)
+
+| Front | Rear |
+| --- | --- |
+| ![Straight front](renders/front.png) | ![Straight rear](renders/rear.png) |
+
+[Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
+
+All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
