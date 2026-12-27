@@ -52,7 +52,7 @@ The [STL](MODEL.md#stl-export) is full size in millimetres. It contains separate
 
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
-All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
+All 29 previews use the [exported GLB](s4_b85.glb). The gallery keeps the original camera angles, framing and studio lighting. Enable environment lighting in your viewer to see the reflections on the paint and glass.
 
 ## For AI agents
 
