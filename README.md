@@ -52,7 +52,7 @@ The [STL](MODEL.md#stl-export) is full size in millimetres. It contains separate
 
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
-All 29 previews use the [exported GLB](s4_b85.glb). The gallery keeps the original camera angles, framing and studio lighting. Enable environment lighting in your viewer to see the reflections on the paint and glass.
+All 29 previews use the [exported GLB](s4_b85.glb). The [panel notes](MODEL.md#lamps-and-bodywork) describe the painted gap beside each lamp and the curves of the wings, front bumper and boot lip. The gallery keeps the original camera angles, framing and studio lighting. Enable environment lighting in your viewer to see the reflections on the paint and glass.
 
 ## For AI agents
 

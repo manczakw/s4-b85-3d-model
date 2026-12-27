@@ -10,8 +10,8 @@ The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro
 | Width including mirrors | 2,040 mm |
 | Wheelbase and tracks | 2,811 mm wheelbase, 1,552 mm front track, 1,539 mm rear track |
 | Overhangs | 868 mm front, 1,037 mm rear |
-| Geometry | 99,998 triangles, 97,952 exported vertices, 47 draw calls |
-| GLB | 4,457,768 bytes, glTF 2.0, no extensions or external files |
+| Geometry | 99,994 triangles, 97,949 exported vertices, 47 draw calls |
+| GLB | 4,457,668 bytes, glTF 2.0, no extensions or external files |
 | Materials | 24 metallic-roughness finishes including paint, smoked glass, lacquer, mirror glass, satin aluminium, polished trim, prismatic reflectors, clear lenses, light guides, separate Alcantara and leather finishes, woven inlays, gauges, rims, tyres, rotors and calipers |
 | Embedded images | Two 1,024 × 512 PNGs for lamp and metal colours and normals with the cabin textures on the colour page, two 1,024 × 256 PNGs for tyre colour and tread normals, one 1,024 × 128 PNG for machined steel, drill marks and caliper lettering |
 
@@ -24,7 +24,7 @@ The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root ar
 
 ## STL export
 
-[Download the binary STL](s4_b85.stl) for geometry inspection. The exporter reads the published GLB, applies the wheel translations and maps each point to `(X, −Z, Y) × 1000`. Set the import unit to millimetres. The nose points toward −Y and Z is up. The full-size car measures 4,716 × 2,040 × 1,406 mm including mirrors. The file contains 99,998 triangles in 4,999,984 bytes.
+[Download the binary STL](s4_b85.stl) for geometry inspection. The exporter reads the published GLB, applies the wheel translations and maps each point to `(X, −Z, Y) × 1000`. Set the import unit to millimetres. The nose points toward −Y and Z is up. The full-size car measures 4,716 × 2,040 × 1,406 mm including mirrors. The file contains 99,994 triangles in 4,999,784 bytes.
 
 The STL preserves all surfaces, including cabin parts, glass and the underbody. It loses textures, transparency, materials and pivots. Thin panels and overlapping assemblies leave open and non-manifold edges. For printing, choose a scale, repair the mesh, add thickness where needed and check the result in a slicer.
 
@@ -65,11 +65,11 @@ The [underside](renders/underbody.png) leaves the lower [V6 block, oil pan, tran
 
 The [European headlamps](renders/headlamp.png) pair a recessed xenon projector with a white LED running light. The unlit indicator window sits behind the guide. A separate clear, fluted corner and a narrow silver edge replace the amber side marker. The [rear lamps](renders/tail-lamp.png) split at the boot opening and retain their red guides, two reflector rows and clear sections. Original colour and normal maps give the prisms depth under changing light. The signal lamps are static.
 
-The [bonnet edge](renders/hood.png) meets the top of the grille surround, dips at each upper corner and follows the headlamp gasket. The edge has a short return behind the trim. The inner tips of the clear covers extend toward the grille while the white light guides sit farther out. The [low three-quarter view](renders/hood-profile.png) shows how the light meets the front wing.
+The [bonnet edge](renders/hood.png) meets the top of the grille surround, dips at each upper corner and follows the headlamp gasket. The edge has a short return behind the trim. A short painted strip separates each lamp from the grille. In front elevation, the narrowest horizontal gap between the outlines measures about 34–35 mm on the mesh. The white light guides sit farther out. The [low three-quarter view](renders/hood-profile.png) shows how the light meets the front wing.
 
 The [bonnet and wing joint](renders/hood-seam.png) curves away from the windscreen, runs straight for about 523 mm over the front wheel and bends down to the headlamp. The sides of the recessed gap follow the same straight line in plan and elevation. The rounded shoulders carry the paint reflection across the joint. The two higher creases in the bonnet remain separate. The centre peaks about 130 mm before the windscreen and drops 6 mm into the black seal.
 
-| Measurement on the mesh | Previous `516f761` | Current |
+| Measurement on the mesh | Baseline `516f761` | Current |
 | --- | ---: | ---: |
 | Height of the panel joint 190 mm behind the front axle | 841 mm | 860 mm |
 | Height of the panel joint above the front axle | 825 mm | 838 mm |
@@ -82,6 +82,8 @@ The [bonnet and wing joint](renders/hood-seam.png) curves away from the windscre
 To check the exported GLB, sample the gap at 12 sections from 283 mm behind the axle to 236 mm ahead. Compare the centre of each section with the straight line through the first and last centres. The largest deviation fell from 21 mm to less than 0.01 mm on each side. The 523 mm span is a modelling choice estimated from the drawing.
 
 Heights above are measured from the ground to the average position of the joint vertices in each section, with interpolation between sections. At 24 points from the centre of the bonnet to the outer lamp on one side, the upper edge of the joint sits within 1.4 mm of the nearest grille or headlamp surface in the model. These dimensions describe a visual fit. They are unsuitable for manufacturing.
+
+The [front elevation](renders/front.png) follows the drawing at the windscreen pillars, upper wings, lamp brows and lower bumper corners. The shoulder widens smoothly into each wheel arch. The painted return below the intakes and the edge of the undertray follow one shallow sweep. The [rear view](renders/rear.png) shows the lower edge of the boot lip falling about 35 mm from the centre to each end. These curves are visual estimates from the drawing. The roof crown and rear window retain their previous shape.
 
 The [rear quarter](renders/rear-quarter.png) follows a continuous curve from the rear door into the wheel flare. The handle, door gap, fuel flap and outer bumper seam follow this surface. Smooth shading normals carry the reflections around the front wings, over the outer rear lamps and across the [rear bumper](renders/rear-bumper.png). The rear bumper keeps its original panel shape and crease.
 
