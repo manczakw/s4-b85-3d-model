@@ -10,8 +10,8 @@ The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro
 | Width including mirrors | 2,040 mm |
 | Wheelbase and tracks | 2,811 mm wheelbase, 1,552 mm front track, 1,539 mm rear track |
 | Overhangs | 868 mm front, 1,037 mm rear |
-| Geometry | 99,574 triangles, 74,735 exported vertices, 44 draw calls |
-| GLB | 3,419,024 bytes, glTF 2.0, no extensions or external files |
+| Geometry | 99,854 triangles, 74,879 exported vertices, 44 draw calls |
+| GLB | 3,424,160 bytes, glTF 2.0, no extensions or external files |
 | Materials | 20 metallic-roughness finishes including paint, smoked glass, lacquer, mirror glass, satin aluminium, polished trim, prismatic reflectors, clear lenses, light guides, leather, rims, tyres, rotors and calipers |
 | Embedded images | Two 1,024 × 512 PNGs for lamp colours and prism normals, two 1,024 × 256 PNGs for tyre colour and tread normals, one 1,024 × 128 PNG for machined steel and drill marks |
 
@@ -26,9 +26,17 @@ The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root ar
 
 The [European headlamps](renders/headlamp.png) pair a recessed xenon projector with a white LED running light. The unlit indicator window sits behind the guide. A separate clear, fluted corner and a narrow silver edge replace the amber side marker. The [rear lamps](renders/tail-lamp.png) split at the boot opening and retain their red guides, two reflector rows and clear sections. Original colour and normal maps give the prisms depth under changing light. The signal lamps are static.
 
-The [bonnet](renders/hood.png) rolls down over the grille and out to the headlamps. Its centre rises 69 mm in the first 100 mm behind the leading edge, up from 40 mm in `3dd58cd`. The grille, lens outlines and windscreen base stayed in place. The two creases widen toward the pillars.
+The [bonnet](renders/hood.png) rolls over the headlamps and curves across the width of the car. The two creases sweep out toward the windscreen pillars. The centre reaches its highest point about 130 mm before the windscreen and drops 6 mm into the black seal. The [low three-quarter view](renders/hood-profile.png) shows the slope into the grille.
 
-The [rear quarter](renders/rear-quarter.png) follows a continuous curve from the rear door into the wheel flare. The handle, door gap, fuel flap and outer [bumper seam](renders/rear-bumper.png) follow the revised skin. Adjusted surface normals smooth the reflections where the wings meet the wheel arches.
+| Bonnet measurement on the mesh | Previous `c6d036f` | Current |
+| --- | ---: | ---: |
+| Centre rise in the first 100 mm behind the grille | 69 mm | 86 mm |
+| Centre height above the ground at the front axle | 931 mm | 944 mm |
+| Offset from the centreline to the inside of a crease at the front axle | 470 mm | 624 mm |
+
+[Audi’s saloon plan and elevation](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=63) guided the sweep and crown. In a separate check against a [side photograph](https://images.hgmsites.net/hug/2013-audi-s4_100368188_h.jpg), the mean vertical offset of the bonnet silhouette fell from about 9 to 4 pixels at 11 points on a 680 × 338 crop. Both renders used the same perspective camera aligned to the wheelbase and front hub. The photo edge was estimated by eye. Perspective, ride height and the wiper area limit the comparison. The table gives model measurements only.
+
+The [rear quarter](renders/rear-quarter.png) follows a continuous curve from the rear door into the wheel flare. The handle, door gap, fuel flap and outer bumper seam follow this surface. Smooth shading normals carry the reflections around the front wings, over the outer rear lamps and across the [rear bumper](renders/rear-bumper.png). The rear bumper keeps its original panel shape and crease.
 
 The European references also guided the mirror repeaters, wing and boot emblems and wide rear plate recess. Both plate positions are blank. The black 19-inch wheels, drilled brake finish, black surrounds and four round exhaust tips are custom styling choices.
 
@@ -50,7 +58,7 @@ These are projected bounds rounded to whole pixels. The camera settings and the 
 
 Blender reopened the GLB in a clean scene and measured its bounds. The [orbit check](renders/turn.png) covered 24 views. The [opening view](renders/mobile.png) uses about 38° from head-on and 11° above horizontal. The [front](renders/front.png) and [rear](renders/rear.png) use centred perspective views. The front camera sits 14.4 m from the model origin at a height of 0.956 m. The rear camera sits 11.4 m away at 1.083 m. Both aim at a height of 0.72 m. The side view is orthographic. No handset performance measurement is available.
 
-The panel contours, paint shade, lamps, brake sizes, 664 mm tyre diameter and sport-seat interior are visual approximations. Narrow highlights can still bend sharply below the rear lamps and at the ends of the diffuser. The windows and lamp covers use alpha blending, so reflections and visibility through overlapping panes vary by viewer. Door seams and the underside are simplified. Brake drilling is textured. This model is for exterior viewing and has no mechanical fit specification.
+The panel contours, paint shade, lamps, brake sizes, 664 mm tyre diameter and sport-seat interior are visual approximations. Narrow highlights can still change direction near the lamp corners, wheel lips, boot recess and diffuser. The bright reflection near the base of the windscreen comes from the opposite mirror in the studio view. The windows and lamp covers use alpha blending, so reflections and visibility through overlapping panes vary by viewer. Door seams and the underside are simplified. Brake drilling is textured. This model is for exterior viewing and has no mechanical fit specification.
 
 ## Author, references and rights
 
@@ -58,6 +66,7 @@ Model direction by [manczakw](https://github.com/manczakw). Original mesh, textu
 
 - [Audi of America dimension drawing, page 4](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_specs.pdf#page=4) and [Audi A4/S4 sedan outline](https://www.audi.com/de/publikationen/weitere/audi-a4-sedan-2012-4d-gd-en-1959/download) guided scale, wheel centres, roof and glass.
 - [Audi of America facelift description, page 2](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_pr.pdf#page=2) guided the bonnet, clipped grille corners, angular intakes and rectangular fog lamps. [TrueCar exterior views](https://www.truecar.com/overview/audi/s4/2014/) and [rear view](https://static.tcimg.net/vehicles/exterior_spin/193dbcfbea2870a9/2014-Audi-S4.jpg) guided the contours.
+- [European front elevation](https://hips.hearstapps.com/mtg-prod/65c91b3da7ec3c0008a56e20/2013-audi-s4-front-end.jpg) and [low three-quarter photograph](https://www.ausmotive.com/images2011/Audi-S4-facelift-06.jpg) guided the leading edge and the way the bonnet meets the headlamps.
 - [Audi’s German A4/S4 catalogue](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=50) and the [front](https://www.audi4ever.com/galerie/bild/26782-audi-s4-standaufnahme/) and [rear](https://www.audi4ever.com/galerie/bild/26784-audi-s4-standaufnahme/) views of the European facelift sedan guided the trim, bonnet, shoulder and lamp finishes.
 - The [facelift bi-xenon assembly](https://www.autewo.de/8k0941044c-8k0941006c-neu-audi-a4/s4/rs4-8k-bixenon-scheinwerfer-led-rechts), [D3S light](https://dm-autoteile.de/?a=17944&lang=eng), [Hella rear pair](https://www.ebay.com/itm/364918424840) and [inner rear lamp](https://www.ebay.com/itm/286120297290) informed the housing shapes and reflector layout. Product photos were visual references only.
 - Michael Chen, [Audi S4 B8](https://3dprintedcarpart.com/parts/audi-s4-b8), [original listing](https://www.thingiverse.com/thing:6133897). The supplied archive credits Chen and specifies Creative Commons Attribution (CC BY) without a version. The B8 STL served as a dimensional cross-check for the bonnet and rear taper. The bumpers and lighting follow the facelift. No source triangles or images are included.

@@ -18,7 +18,7 @@ A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for
 | --- | --- |
 | ![Hood leading edge above the grille and headlamps](renders/hood.png) | ![Tail lamps and bumper corners above the four exhaust outlets](renders/rear-bumper.png) |
 
-[Rear quarter, wheel arch and fuel flap](renders/rear-quarter.png) · [Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
+[Hood profile over the front lamp](renders/hood-profile.png) · [Rear quarter, wheel arch and fuel flap](renders/rear-quarter.png) · [Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
 
 | European xenon headlamp | Split rear lamp |
 | --- | --- |
