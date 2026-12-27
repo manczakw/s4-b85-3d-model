@@ -46,6 +46,12 @@ A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for
 
 All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
 
+## For AI agents
+
+- Load [`s4_b85.glb`](s4_b85.glb) in apps. The model uses metres, with +Y up, +Z forward and +X to the driver’s left.
+- Edit [`s4_b85.blend`](s4_b85.blend) and export a self-contained GLB. Preserve the [dimensions and wheel pivots](MODEL.md#measured-export).
+- After each export, run the [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator), update [`validation.json`](validation.json) and render the [previews](renders/) from the GLB.
+
 ## License
 
 Copyright 2026 [manczakw](https://github.com/manczakw).
