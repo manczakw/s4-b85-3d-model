@@ -18,7 +18,7 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 3389820
+        "byteLength": 3393660
       },
       {
         "pointer": "/images/0",
@@ -93,8 +93,8 @@
     "hasTextures": true,
     "hasDefaultScene": true,
     "drawCallCount": 44,
-    "totalVertexCount": 74879,
-    "totalTriangleCount": 99854,
+    "totalVertexCount": 75047,
+    "totalTriangleCount": 99822,
     "maxUVs": 1,
     "maxInfluences": 0,
     "maxAttributes": 4

@@ -10,8 +10,8 @@ The [GLB](s4_b85.glb) represents a left-hand-drive 2014 European Audi S4 quattro
 | Width including mirrors | 2,040 mm |
 | Wheelbase and tracks | 2,811 mm wheelbase, 1,552 mm front track, 1,539 mm rear track |
 | Overhangs | 868 mm front, 1,037 mm rear |
-| Geometry | 99,854 triangles, 74,879 exported vertices, 44 draw calls |
-| GLB | 3,424,160 bytes, glTF 2.0, no extensions or external files |
+| Geometry | 99,822 triangles, 75,047 exported vertices, 44 draw calls |
+| GLB | 3,428,000 bytes, glTF 2.0, no extensions or external files |
 | Materials | 20 metallic-roughness finishes including paint, smoked glass, lacquer, mirror glass, satin aluminium, polished trim, prismatic reflectors, clear lenses, light guides, leather, rims, tyres, rotors and calipers |
 | Embedded images | Two 1,024 × 512 PNGs for lamp colours and prism normals, two 1,024 × 256 PNGs for tyre colour and tread normals, one 1,024 × 128 PNG for machined steel and drill marks |
 
@@ -26,15 +26,19 @@ The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root ar
 
 The [European headlamps](renders/headlamp.png) pair a recessed xenon projector with a white LED running light. The unlit indicator window sits behind the guide. A separate clear, fluted corner and a narrow silver edge replace the amber side marker. The [rear lamps](renders/tail-lamp.png) split at the boot opening and retain their red guides, two reflector rows and clear sections. Original colour and normal maps give the prisms depth under changing light. The signal lamps are static.
 
-The [bonnet](renders/hood.png) rolls over the headlamps and curves across the width of the car. The two creases sweep out toward the windscreen pillars. The centre reaches its highest point about 130 mm before the windscreen and drops 6 mm into the black seal. The [low three-quarter view](renders/hood-profile.png) shows the slope into the grille.
+The [bonnet edge](renders/hood.png) meets the top of the grille surround, dips at each upper corner and follows the headlamp gasket. The edge has a short return behind the trim. The inner tips of the clear covers extend toward the grille while the white light guides sit farther out. The [low three-quarter view](renders/hood-profile.png) shows how the light meets the front wing.
 
-| Bonnet measurement on the mesh | Previous `c6d036f` | Current |
+The [bonnet and wing joint](renders/hood-seam.png) drops from the windscreen, flattens over the axle, then turns down to the headlamp. A recessed channel with rolled edges replaces the old line on the surface. The two higher creases in the bonnet remain separate. The centre peaks about 130 mm before the windscreen and drops 6 mm into the black seal.
+
+| Measurement on the mesh | Previous `6f0a995` | Current |
 | --- | ---: | ---: |
-| Centre rise in the first 100 mm behind the grille | 69 mm | 86 mm |
-| Centre height above the ground at the front axle | 931 mm | 944 mm |
-| Offset from the centreline to the inside of a crease at the front axle | 470 mm | 624 mm |
+| Height of the panel joint 190 mm behind the front axle | 884 mm | 841 mm |
+| Height of the panel joint above the front axle | 861 mm | 825 mm |
+| Height of the panel joint 460 mm ahead of the front axle | 763 mm | 748 mm |
+| Centre rise in the first 100 mm behind the bonnet edge | 86 mm | 88 mm |
+| Centre height above the ground at the front axle | 944 mm | 944 mm |
 
-[Audi’s saloon plan and elevation](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=63) guided the sweep and crown. In a separate check against a [side photograph](https://images.hgmsites.net/hug/2013-audi-s4_100368188_h.jpg), the mean vertical offset of the bonnet silhouette fell from about 9 to 4 pixels at 11 points on a 680 × 338 crop. Both renders used the same perspective camera aligned to the wheelbase and front hub. The photo edge was estimated by eye. Perspective, ride height and the wiper area limit the comparison. The table gives model measurements only.
+[Audi’s saloon plan and elevation](https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A4-2013-GER.pdf#page=63) guided the crown. The [side photograph](https://images.hgmsites.net/hug/2013-audi-s4_100368188_h.jpg) guided the joint. The side check uses a perspective camera aligned to the wheelbase and front hub. Heights above are measured from the ground to the average position of the joint vertices in each section, with interpolation between sections. At 24 points from the centre of the bonnet to the outer lamp on one side, the upper edge of the joint sits within 1.4 mm of the nearest grille or headlamp surface in the model. These dimensions describe a visual fit. They are unsuitable for manufacturing.
 
 The [rear quarter](renders/rear-quarter.png) follows a continuous curve from the rear door into the wheel flare. The handle, door gap, fuel flap and outer bumper seam follow this surface. Smooth shading normals carry the reflections around the front wings, over the outer rear lamps and across the [rear bumper](renders/rear-bumper.png). The rear bumper keeps its original panel shape and crease.
 
