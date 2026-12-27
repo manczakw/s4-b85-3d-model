@@ -14,6 +14,12 @@ A near-black 2014 US quattro sedan, built for a 360° exterior view on a phone. 
 | --- | --- |
 | ![Straight front](renders/front.png) | ![Straight rear](renders/rear.png) |
 
+| Hood and grille | Rear bumper and trunk |
+| --- | --- |
+| ![Hood leading edge above the grille and headlamps](renders/hood.png) | ![Tail lamps and bumper corners above the four exhaust outlets](renders/rear-bumper.png) |
+
+[Compare the grille and rear lamp dimensions with 2014 S4 studio photographs](MODEL.md#front-and-rear-proportions)
+
 | US xenon headlamp | Split rear lamp |
 | --- | --- |
 | ![Headlamp with a recessed projector, bent light guide and amber side marker](renders/headlamp.png) | ![Tail lamp showing two reflector rows, clear strip and boot seam](renders/tail-lamp.png) |
