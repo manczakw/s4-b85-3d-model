@@ -22,6 +22,14 @@ The GLB uses metres, right-handed axes, +Y up and +Z forward. Rotate the root ar
 | `Wheel_FL`, `Wheel_FR` | +0.776 / −0.776 | 0.332 | +1.490 |
 | `Wheel_RL`, `Wheel_RR` | +0.7695 / −0.7695 | 0.332 | −1.321 |
 
+## STL export
+
+[Download the binary STL](s4_b85.stl) for geometry inspection. The exporter reads the published GLB, applies the wheel translations and maps each point to `(X, −Z, Y) × 1000`. Set the import unit to millimetres. The nose points toward −Y and Z is up. The full-size car measures 4,716 × 2,040 × 1,406 mm including mirrors. The file contains 99,998 triangles in 4,999,984 bytes.
+
+The STL preserves all surfaces, including cabin parts, glass and the underbody. It loses textures, transparency, materials and pivots. Thin panels and overlapping assemblies leave open and non-manifold edges. For printing, choose a scale, repair the mesh, add thickness where needed and check the result in a slicer.
+
+Run `python3 tools/export_stl.py` to regenerate the file and `python3 tools/export_stl.py --check` to compare a fresh in-memory export with the committed copy in a clean checkout. See the [push instructions](AGENTS.md#before-every-push) for the local check and [automated exports](.github/workflows/stl.yml).
+
 ## Cabin and running gear
 
 [The steering wheel and instruments](renders/left-hand-drive.png) sit on the vehicle’s left, towards +X when looking along +Z with +Y up. The wheel centre and driver’s seat centre are both about 0.39 m left of the centreline.

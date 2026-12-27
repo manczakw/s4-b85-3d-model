@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Regenerate the STL for each outgoing branch tip, including non-HEAD pushes."""
+
+import subprocess
+import sys
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+from export_stl import build
+
+
+def blob(oid, path):
+    return subprocess.check_output(['git', 'cat-file', 'blob', f'{oid}:{path}'])
+
+
+for line in sys.stdin:
+    _, oid, ref, _ = line.split()
+    if not ref.startswith('refs/heads/') or not oid.strip('0'):
+        continue
+    try:
+        regenerated = build(blob(oid, 's4_b85.glb'))
+        if blob(oid, 's4_b85.stl') != regenerated:
+            raise ValueError('STL differs from the GLB export')
+    except (subprocess.CalledProcessError, ValueError) as error:
+        sys.exit(f'{ref} failed STL verification ({error}). '
+                 'Run python3 tools/export_stl.py and commit the regenerated STL.')
+    print(f'{ref} matches the fresh STL export.')

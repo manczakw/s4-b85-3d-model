@@ -2,7 +2,9 @@
 
 A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for a 360° exterior view on a phone. The car has satin aluminium mirrors, black window surrounds, a smoked sunroof and 19-inch split-spoke wheels. The front brakes use 380 × 36 mm discs, and the cabin has Lunar Silver Alcantara inserts with black bolsters.
 
-[**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Dimensions and credits](MODEL.md) · [Apache 2.0](LICENSE)
+[**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Download STL](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.stl) · [Dimensions and credits](MODEL.md) · [Apache 2.0](LICENSE)
+
+The [STL](MODEL.md#stl-export) is full size in millimetres. It contains separate parts and open surfaces. Repair and scale the mesh before 3D printing.
 
 ![Front three-quarter view of the Audi S4 on a charcoal studio floor](renders/front-three-quarter.png)
 
@@ -54,14 +56,17 @@ All views were rendered from the exported GLB. The studio belongs to the renders
 
 ## For AI agents
 
+Read [AGENTS.md](AGENTS.md) for the modelling brief, reference dimensions, privacy rules and publication checks.
+
 - Load [`s4_b85.glb`](s4_b85.glb) in apps. The model uses metres, with +Y up, +Z forward and +X to the driver’s left.
 - Edit [`s4_b85.blend`](s4_b85.blend) and export a self-contained GLB. Preserve the [dimensions and wheel pivots](MODEL.md#measured-export).
 - After each export, run the [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator), update [`validation.json`](validation.json) and render the [previews](renders/) from the GLB.
+- Run `python3 tools/export_stl.py` before each push. Commit the matching STL. [GitHub Actions](.github/workflows/stl.yml) also rebuilds it on every push and checks the committed copy.
 
 ## License
 
 Copyright 2026 [manczakw](https://github.com/manczakw).
 
-The [Apache License, Version 2.0](LICENSE) covers the original Blender source, GLB export, textures, renders and documentation. You may use, modify and redistribute this work, including commercially, under its terms.
+The [Apache License, Version 2.0](LICENSE) covers the original Blender source, GLB and STL exports, textures, renders and documentation. You may use, modify and redistribute this work, including commercially, under its terms.
 
 This is an independent project. The license grants no rights to Audi, Michelin, Zimmermann or Akebono trademarks or [third-party reference material](MODEL.md#author-references-and-rights).
