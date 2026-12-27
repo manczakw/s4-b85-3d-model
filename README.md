@@ -24,6 +24,24 @@ A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for
 | --- | --- |
 | ![Headlamp with a recessed projector, bent light guide and clear prismatic corner](renders/headlamp.png) | ![Tail lamp showing two reflector rows, clear strip and boot seam](renders/tail-lamp.png) |
 
+## Cabin and running gear
+
+| Left-hand drive | Lunar Silver Alcantara and black leather |
+| --- | --- |
+| ![Dashboard and wheel from behind the front seats](renders/left-hand-drive.png) | ![Two-tone sport seats viewed through the cabin](renders/sport-seats.png) |
+
+[Rear bench](renders/rear-seats.png) · [Mirror cap and indicator](renders/mirror-cap.png) · [Mirror glass](renders/mirror-glass.png)
+
+| 19-inch split spokes | Front brake detail |
+| --- | --- |
+| ![Gloss-black front wheel with ten split spokes and ring centre cap](renders/wheel.png) | ![Silver caliper and drilled disc seen through the spokes](renders/brakes.png) |
+
+![View from below showing the front of the car on the left, gearbox, transmission tunnel, rear differential and twin exhaust pipes](renders/underbody.png)
+
+[Engine and gearbox](renders/engine-gearbox.png) · [Rear differential and silencers](renders/rear-drive.png) · [Exhaust tips at the diffuser](renders/exhaust.png) · [Modelling notes and references](MODEL.md#cabin-and-running-gear)
+
+## Export checks
+
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
 All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
