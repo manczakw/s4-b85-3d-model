@@ -18,7 +18,7 @@
         "pointer": "/buffers/0",
         "mimeType": "application/gltf-buffer",
         "storage": "glb",
-        "byteLength": 3054024
+        "byteLength": 3349200
       },
       {
         "pointer": "/images/0",
@@ -26,7 +26,7 @@
         "storage": "buffer-view",
         "image": {
           "width": 1024,
-          "height": 256,
+          "height": 512,
           "format": "rgb",
           "primaries": "srgb",
           "transfer": "srgb",
@@ -39,7 +39,7 @@
         "storage": "buffer-view",
         "image": {
           "width": 1024,
-          "height": 256,
+          "height": 512,
           "format": "rgb",
           "primaries": "srgb",
           "transfer": "srgb",
@@ -48,6 +48,32 @@
       },
       {
         "pointer": "/images/2",
+        "mimeType": "image/png",
+        "storage": "buffer-view",
+        "image": {
+          "width": 1024,
+          "height": 256,
+          "format": "rgb",
+          "primaries": "srgb",
+          "transfer": "srgb",
+          "bits": 8
+        }
+      },
+      {
+        "pointer": "/images/3",
+        "mimeType": "image/png",
+        "storage": "buffer-view",
+        "image": {
+          "width": 1024,
+          "height": 256,
+          "format": "rgb",
+          "primaries": "srgb",
+          "transfer": "srgb",
+          "bits": 8
+        }
+      },
+      {
+        "pointer": "/images/4",
         "mimeType": "image/png",
         "storage": "buffer-view",
         "image": {
@@ -61,14 +87,14 @@
       }
     ],
     "animationCount": 0,
-    "materialCount": 19,
+    "materialCount": 20,
     "hasMorphTargets": false,
     "hasSkins": false,
     "hasTextures": true,
     "hasDefaultScene": true,
-    "drawCallCount": 43,
-    "totalVertexCount": 73531,
-    "totalTriangleCount": 99850,
+    "drawCallCount": 44,
+    "totalVertexCount": 74360,
+    "totalTriangleCount": 98806,
     "maxUVs": 1,
     "maxInfluences": 0,
     "maxAttributes": 4

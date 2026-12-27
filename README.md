@@ -14,6 +14,10 @@ A near-black 2014 US quattro sedan, built for a 360° exterior view on a phone. 
 | --- | --- |
 | ![Straight front](renders/front.png) | ![Straight rear](renders/rear.png) |
 
+| US xenon headlamp | Split rear lamp |
+| --- | --- |
+| ![Headlamp with a recessed projector, bent light guide and amber side marker](renders/headlamp.png) | ![Tail lamp showing two reflector rows, clear strip and boot seam](renders/tail-lamp.png) |
+
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
 All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
