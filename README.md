@@ -2,7 +2,7 @@
 
 A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for a 360° exterior view on a phone. The car has satin aluminium mirrors, black window surrounds, a smoked sunroof and 19-inch split-spoke wheels.
 
-[**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Dimensions, credits and use](MODEL.md)
+[**Download GLB**](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.glb) · [Blender source](https://raw.githubusercontent.com/manczakw/s4-b85-3d-model/main/s4_b85.blend) · [Dimensions and credits](MODEL.md) · [Apache 2.0](LICENSE)
 
 ![Front three-quarter view of the Audi S4 on a charcoal studio floor](renders/front-three-quarter.png)
 
@@ -45,3 +45,11 @@ A near-black European 2014 Audi S4 quattro sedan with left-hand drive, built for
 [Phone view at 360 × 235](renders/mobile.png) · [Full turn in 15° steps](renders/turn.png) · [Khronos validation report](validation.json)
 
 All views were rendered from the exported GLB. The studio belongs to the renders. Supply environment lighting in your viewer to see the paint and glass reflections.
+
+## License
+
+Copyright 2026 [manczakw](https://github.com/manczakw).
+
+The [Apache License, Version 2.0](LICENSE) covers the original Blender source, GLB export, textures, renders and documentation. You may use, modify and redistribute this work, including commercially, under its terms.
+
+This is an independent project. The license grants no rights to Audi trademarks or [third-party reference material](MODEL.md#author-references-and-rights).

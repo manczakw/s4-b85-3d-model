@@ -74,7 +74,9 @@ The panel contours, paint shade, lamps, brake sizes, 664 mm tyre diameter and sp
 
 ## Author, references and rights
 
-Model direction by [manczakw](https://github.com/manczakw). Original mesh, texture maps and renders made with OpenAI Codex and Blender. The project owner can edit the source and bundle the GLB in the intended private application. This repository grants no general redistribution licence for the new model. Audi names and emblems belong to their respective owners. This is an independent visualisation.
+Model direction by [manczakw](https://github.com/manczakw). Original mesh, texture maps and renders made with OpenAI Codex and Blender.
+
+The project's original work is licensed under the [Apache License, Version 2.0](LICENSE). Audi names and emblems belong to their respective owners. This independent visualisation grants no rights to those marks or to the reference materials listed below.
 
 - [Audi of America dimension drawing, page 4](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_specs.pdf#page=4) and [Audi A4/S4 sedan outline](https://www.audi.com/de/publikationen/weitere/audi-a4-sedan-2012-4d-gd-en-1959/download) guided scale, wheel centres, roof and glass.
 - [Audi of America facelift description, page 2](https://www.audiworld.com/wp-content/uploads/2014/03/13S4_pr.pdf#page=2) guided the bonnet, clipped grille corners, angular intakes and rectangular fog lamps. [TrueCar exterior views](https://www.truecar.com/overview/audi/s4/2014/) and [rear view](https://static.tcimg.net/vehicles/exterior_spin/193dbcfbea2870a9/2014-Audi-S4.jpg) guided the contours.
